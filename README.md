@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=cowbop-banner.jpg.jfif" width="100%" alt="Banner"/>
+  <img src="./cowbop-banner.jpg.jfif" width="100%" alt="Banner"/>
 </p>
 
 <div align="center">
