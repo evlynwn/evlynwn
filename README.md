@@ -47,7 +47,6 @@ I'm interested in web development and programming, always learning new technolog
 ![Postman](https://img.shields.io/badge/Postman-0B0B0D?style=for-the-badge&logo=postman&logoColor=C9A96E)
 
 </div>
----
 
 ## GITHUB STATISTICS
 
