@@ -53,7 +53,7 @@ I'm interested in web development and programming, always learning new technolog
 ---
 
 <div align="center">
-### "𝑇ℎ𝑒 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑒 𝑖𝑠 𝑓𝑢𝑙𝑙 𝑜𝑓 𝑝𝑜𝑠𝑠𝑖𝑏𝑖𝑙𝑖𝑡𝑖𝑒𝑠𝜗ৎ."
+ "𝑇ℎ𝑒 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑒 𝑖𝑠 𝑓𝑢𝑙𝑙 𝑜𝑓 𝑝𝑜𝑠𝑠𝑖𝑏𝑖𝑙𝑖𝑡𝑖𝑒𝑠𝜗ৎ."
 
 <sub>Somewhere between dreams and code.</sub>
 
