@@ -2,9 +2,6 @@
   <img src="./cowbop-banner.jpg.jfif" width="100%" alt="Banner"/>
 </p>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0D&height=120&section=header&text=SEE%20YOU,%20SPACE%20COWBOY.&fontSize=27&fontColor=C9A96E&fontAlignY=55&animation=fadeIn" width="100%"/>
-
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3500&pause=1200&color=C9A96E&center=true&vCenter=true&width=750&lines=See+you,+space+cowboy...;Lost+somewhere+between+stars+and+dreams.;The+universe+is+full+of+possibilities." />
