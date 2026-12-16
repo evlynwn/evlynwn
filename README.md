@@ -22,14 +22,6 @@ Hi! I'm Evellyn, 18 years old, a Systems Development student at SENAI Jandira, B
 
 I'm interested in web development and programming, always learning new technologies, improving my skills and building projects.
 
-```text
-◈ class      → Junior Developer
-◈ origin     → Brazil, BR
-◈ focus      → Web Development
-◈ stack      → HTML / CSS / JavaScript / Vue
-◈ learning   → Node.js / SQL / Svelte
-◈ status     → Hunter. Refuses to go hollow.
-```
 
 ## TECHNOLOGIES
 
