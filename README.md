@@ -1,7 +1,3 @@
-<div align="center">
-  <img scr="cowbop-banner.jpg.jfif" 
-  width="100%" />
-</div>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0D&height=120&section=header&text=SEE%20YOU,%20SPACE%20COWBOY.&fontSize=27&fontColor=C9A96E&fontAlignY=55&animation=fadeIn" width="100%"/>
