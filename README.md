@@ -18,7 +18,7 @@
 > *"Whatever happens, happens."*
 >
 
-Hi! I'm Evellyn, 18 years old, a Systems Development student at SENAI Jandira, Brazil.
+Hi! I'm Evellyn, 18 years old, a Systems Development student at SENAI Jandira.
 
 I'm interested in web development and programming, always learning new technologies, improving my skills and building projects.
 
