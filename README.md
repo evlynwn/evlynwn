@@ -1,3 +1,6 @@
+<p align="center">
+  <img src=cowbop-banner.jpg.jfif" width="100%" alt="Banner"/>
+</p>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0D&height=120&section=header&text=SEE%20YOU,%20SPACE%20COWBOY.&fontSize=27&fontColor=C9A96E&fontAlignY=55&animation=fadeIn" width="100%"/>
@@ -14,31 +17,39 @@
 
 ---
 
-## ✦ ABOUT ME
+### Junior Developer
 
-```yaml
-name: Evellyn Santiago
-occupation: Student & Developer in Progress
-interests:
-  - Programming
-  - Technology
-  - Web Development
-  - Creative Projects
-currently_learning: Software Development
-goal: Turning ideas into code
+> *"Whatever happens, happens."*
+>
+
+Hi! I'm Evellyn, 18 years old, a Systems Development student at SENAI Jandira, Brazil.
+
+I'm interested in web development and programming, always learning new technologies, improving my skills and building projects.
+
+```text
+◈ class      → Junior Developer
+◈ origin     → Brazil, BR
+◈ focus      → Web Development
+◈ stack      → HTML / CSS / JavaScript / Vue
+◈ learning   → Node.js / SQL / Svelte
+◈ status     → Hunter. Refuses to go hollow.
 ```
 
-I'm a student passionate about technology and programming.
-
-Currently developing my skills, exploring new technologies and building projects to improve my knowledge.
-
-I believe every line of code is a new possibility.
-
----
-
-## ✦ TECHNOLOGIES & TOOLS
+## ✦ TECHNOLOGIES
 
 <div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-252525?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-252525?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-252525?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Vue.js](https://img.shields.io/badge/Vue.js-252525?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-252525?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Node.js](https://img.shields.io/badge/Node.js-252525?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![MySQL](https://img.shields.io/badge/MySQL-252525?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Git](https://img.shields.io/badge/Git-252525?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-252525?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Postman](https://img.shields.io/badge/Postman-252525?style=for-the-badge&logo=postman&logoColor=FF6C37)
+
 
 ### Languages & Development
 
@@ -94,7 +105,7 @@ I believe every line of code is a new possibility.
 <img src="https://img.shields.io/badge/GitHub-0D0D0F?style=for-the-badge&logo=github&logoColor=C9A96E"/>
 </a>
 
-<a href="SEU-LINKEDIN">
+<a href="https://www.linkedin.com/in/evellyn-santiago-b6b5a5382/">
 <img src="https://img.shields.io/badge/LinkedIn-0D0D0F?style=for-the-badge&logo=linkedin&logoColor=C9A96E"/>
 </a>
 
