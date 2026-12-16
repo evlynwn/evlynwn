@@ -72,11 +72,10 @@ I'm interested in web development and programming, always learning new technolog
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0D&height=3"/>
 
-### "The universe is full of possibilities."
+### "𝑇ℎ𝑒 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑒 𝑖𝑠 𝑓𝑢𝑙𝑙 𝑜𝑓 𝑝𝑜𝑠𝑠𝑖𝑏𝑖𝑙𝑖𝑡𝑖𝑒𝑠𝜗ৎ."
 
 <sub>Somewhere between dreams and code.</sub>
 
-# SEE YOU, SPACE COWBOY. ✦
 
 </div>
 
